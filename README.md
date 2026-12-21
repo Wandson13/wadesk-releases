@@ -74,7 +74,8 @@ Na página da [**última versão**](https://github.com/Wandson13/wadesk-releases
 | 🖥️ **Tela em tempo real** | Até 30 fps, qualidade ajustável, vários monitores e tela cheia |
 | 🖱️ **Controle total** | Mouse e teclado; tecla Windows, Alt+Tab e Alt+F4 vão para o outro PC, e tem botão Ctrl+Alt+Del |
 | 🔊 **Som do PC acessado** | Ouça o que toca no outro computador, com botão de mudo |
-| 🛡️ **Modo serviço** | Veja e controle as janelas de administrador (UAC) e a tela de bloqueio. Já vem no instalador |
+| 🛡️ **Modo serviço** | Veja e controle as janelas de administrador (UAC), a tela de bloqueio e a tela de entrada do Windows antes do login (com a senha de acesso não supervisionado). Já vem no instalador |
+| 🔄 **Reinício remoto** | Reinicie o PC acessado e o WADesk reconecta sozinho quando ele voltar |
 | 🕘 **Histórico de sessões** | Lista dos acessos feitos e recebidos, com data e duração |
 | 💬 **Chat** | Converse durante a sessão, com histórico opcional |
 | 📁 **Arquivos** | Envie arquivos pelo botão ou arrastando para a tela |
