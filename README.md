@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Wandson13/wadesk-releases/releases/latest"><img alt="Última versão" src="https://img.shields.io/github/v/release/Wandson13/wadesk-releases?style=for-the-badge&label=versão&color=f97316" /></a>
+  <a href="https://github.com/Wandson13/wadesk-releases/releases/latest"><img alt="Última versão" src="https://img.shields.io/github/v/release/Wandson13/wadesk-releases?style=for-the-badge&label=vers%C3%A3o&color=f97316" /></a>
   <a href="https://github.com/Wandson13/wadesk-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Wandson13/wadesk-releases/total?style=for-the-badge&label=downloads&color=ef4444" /></a>
   <img alt="Windows" src="https://img.shields.io/badge/Windows_10_e_11-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
 </p>
@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://github.com/Wandson13/wadesk-releases/releases/latest">
-    <img alt="Baixar o WADesk para Windows" src="https://img.shields.io/badge/⬇_Baixar_para_Windows-ef4444?style=for-the-badge&logoColor=white&labelColor=f97316" height="48" />
+    <img alt="Baixar o WADesk para Windows" src="https://img.shields.io/badge/%E2%AC%87_Baixar_para_Windows-ef4444?style=for-the-badge&logoColor=white&labelColor=f97316" height="48" />
   </a>
 </p>
 
