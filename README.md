@@ -20,7 +20,7 @@
     <img alt="Baixar o WADesk para Windows" src="https://img.shields.io/badge/%E2%AC%87_Baixar_para_Windows-ef4444?style=for-the-badge&logoColor=white&labelColor=f97316" height="48" />
   </a>
 </p>
-<p align="center"><sub>Versão atual: <b><!-- versao -->0.1.13<!-- /versao --></b> · Windows 10 e 11 (64 bits)</sub></p>
+<p align="center"><sub>Versão atual: <b><!-- versao -->0.1.14<!-- /versao --></b> · Windows 10 e 11 (64 bits)</sub></p>
 
 <br />
 
