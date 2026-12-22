@@ -76,6 +76,7 @@ Na página da [**última versão**](https://github.com/Wandson13/wadesk-releases
 | 🔊 **Som do PC acessado** | Ouça o que toca no outro computador, com botão de mudo |
 | 🛡️ **Modo serviço** | Veja e controle as janelas de administrador (UAC), a tela de bloqueio e a tela de entrada do Windows antes do login (com a senha de acesso não supervisionado). Já vem no instalador |
 | 🔄 **Reinício remoto** | Reinicie o PC acessado e o WADesk reconecta sozinho quando ele voltar |
+| 🔑 **Senha salva por cliente** | Conecte direto pelos Recentes e Favoritos com a senha de acesso não supervisionado, guardada criptografada no seu PC |
 | 🕘 **Histórico de sessões** | Lista dos acessos feitos e recebidos, com data e duração |
 | 💬 **Chat** | Converse durante a sessão, com histórico opcional |
 | 📁 **Arquivos** | Envie arquivos pelo botão ou arrastando para a tela |
